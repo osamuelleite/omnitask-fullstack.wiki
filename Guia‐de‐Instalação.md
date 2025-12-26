@@ -18,6 +18,6 @@ cd backend
 # O comando abaixo baixa as dependências e roda o servidor
 ./mvnw spring-boot:run
 ```
-Sucesso: O servidor iniciará na porta `8080`.
+- Sucesso: O servidor iniciará na porta `8080`.
 
-Banco de Dados: Acesse o console do H2 em http://localhost:8080/h2-console (JDBC URL: `jdbc:h2:mem:testdb`).
+- Banco de Dados: Acesse o console do H2 em http://localhost:8080/h2-console (JDBC URL: `jdbc:h2:mem:testdb`).
