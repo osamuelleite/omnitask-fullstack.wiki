@@ -37,3 +37,39 @@ Retorna a lista completa de tarefas cadastradas.
     "completed": false
   }
 ]
+
+2. Criar nova tarefa
+Cadastra um novo item no banco de dados.
+
+Método: POST
+
+Rota: /tasks
+
+Corpo da Requisição (JSON):
+
+JSON
+
+{
+  "title": "Nova Tarefa",
+  "description": "Descrição detalhada",
+  "completed": false
+}
+Resposta (200 OK): Retorna o objeto criado com o id gerado.
+
+3. Atualizar Tarefa
+Utilizado para marcar como concluída ou editar textos.
+
+Método: PUT
+
+Rota: /tasks/{id}
+
+Corpo da Requisição: O mesmo do POST.
+
+4. Deletar Tarefa
+Remove permanentemente uma tarefa.
+
+Método: DELETE
+
+Rota: /tasks/{id}
+
+Resposta (200 OK): Sem conteúdo.
